@@ -1,1 +1,6 @@
 .venv/
+archive.zip
+skin_type_classification_dataset/
+face_landmarker.task
+requirements.txt
+pyrightconfig.json
